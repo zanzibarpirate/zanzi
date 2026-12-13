@@ -1,6 +1,41 @@
 # CA PE Civil Surveying CBT — Project Status
 
-Last updated: November 8, 2026 (PassPE-497 import + BPELSG retag + weak-area drill)
+Last updated: December 11, 2026 (Conceptual-B import, 381 questions)
+
+## Session: Dec 11, 2026 — Conceptual Exam B import
+
+- **Conceptual-B added** (381 questions, ids 90001–90381 = 90000 + the Word
+  file's question number; source tag `Conceptual-B`). Source: owner's Word
+  file "PE Surveying Exam B Conceptual with Solutions Q1-381" (conceptual
+  questions compiled from CPESR 1-5/Timed/Untimed, PassPE 497, Chelapati
+  Test 1, "written for test plan" items, and Q229-381 from "1001 Solved
+  Surveying Fundamental Problems", California rules where they differ).
+  Correct answer = bold-italic choice in the file; each question has a
+  "Why:" explanation (becomes the solution; "Note:" sentences become
+  `.user-note`). `qtype` theory (58-62 and 114 = read). 17 figures embedded
+  as small base64 PNG/JPEG (`qimg`), each viewed before embedding. Extra
+  field `orig` keeps the Word file's per-question source line.
+- **156 of the 381 are repeats of questions already in the simulator** (stem
+  similarity >= .72 AND choice overlap >= .45) and are tagged
+  `duplicate_of` (hidden by default, shown with "Include duplicate
+  questions"). 225 are active/new (114 PLSS/boundary law, 28 GPS/datums,
+  20 photogrammetry, 16 state plane, ...). Topic/cat for the new ones are
+  keyword-assigned from the file's 16 headings — review if any look off.
+- **Answer conflicts left untagged (both versions kept, owner to decide):**
+  90042 vs Chelapati-17 id 20024 (GPS measures time vs distance); 90080 vs
+  20032 (photogrammetric survey vs photo enlargement); 90177 vs 20008 (grid
+  north: "both A and B" vs "parallel to central meridian"). Chelapati-17's
+  answers were derived (source had no key), so the Word file's checked
+  answers may be the better ones. 90003 and 90156 looked like matches but
+  are different questions (reworded statements / horizontal vs vertical
+  datum), so they are also untagged.
+- Source flag: 90059 (transit scale) prints choices A and D identically in
+  the source; flagged in-solution.
+- Landing subtitle updated to 1,887 questions combined.
+- Validation: JSON parses, 1,887 unique ids, 381/381 four choices + valid
+  answer, div-balanced solutions, no dangling `duplicate_of`, page loads
+  with the new `Conceptual-B (381)` chip (225 active / 381 with dups),
+  figure and multi-line-choice questions render correctly.
 
 ## Session: Nov 8, 2026 — PassPE 497 + progress tracking
 
@@ -470,3 +505,14 @@ Work through this systematically and check in with the compiled
 CPESR-Untimed1_Compiled_Review.html and the updated unified_simulator.html
 as the two deliverables at the end.
 ```
+
+## Dec 13, 2026 — Exam A, full Exam B, Practice Bank, tags, study calendar
+- unified_simulator.html now 2,281 questions: + Exam A (367, ids 91001-91367), + Practice-Bank (27, ids 92001-92027; book's 5 options cut to 4, dropped option named in a "Flagged item" note on each solution).
+- Images for both live in examA/ (1,108 PNGs, 21 MB). Upload examA/ next to unified_simulator.html. Practice-Bank images are examA/pb_*.png.
+- Every question has chE (EET chapter) and chP (PassPE chapter). Exam A has aclass (Class Index), Conceptual-B has bclass. Filters: EET chapter chips, PassPE chapter chips, class text box.
+- Single-source sessions show every question, repeats included (fix for Conceptual-B 156 hidden repeats).
+- Study calendar (Dec 13 - Feb 25, 75 days): Sun mocks 2:40/question, Mon-Thu 28 timed (150 s soft timer), Fri/Sat repair (untimed, hints), Feb 21-24 review. Plan store cesPlan_v1, completions cesPlanDone_v1.
+- Weekly plan file import (one button, replaces days by date, archives replaced undone days). Format: {"plan_id":"...","days":[{"date":"YYYY-MM-DD","type":"weekday|repair|mock|review","title":"...","ids":[...],"mode":"exam|study","pace":150}]}
+- Miss reasons asked only at end of exam in review: radio buttons + free-text note. Weekly report (copy / download JSON) covers 14 days plus full history.
+- Hint ladder (3 levels) in Study mode. Exam A answer key fix: sentinel bug found and fixed; all 184 Q1-184 answers match the CPESR originals.
+- Known: Word colour coding lost (kept only inside images); Q185+ equations are images; Exam A page references not yet shown; area mapping of curves/earthwork (V in simulator vs III/IV in Crosswalk) pending decision. EXAM_DATE = 2027-02-25.

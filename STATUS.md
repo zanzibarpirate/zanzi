@@ -524,3 +524,8 @@ as the two deliverables at the end.
 - Area remap (Crosswalk): hc, vc -> III; earthwork -> IV. Construction stays V. Plan rebuilt so weekdays are 8/4/8/2/6 under the new areas. Past history keeps working (areas are looked up from the question).
 - Q6039 removed (duplicate of 6034). Q6040: source question has no extra wording; worked note added to its solution (PT = 20+01.08, key C verified).
 - Weekly report: by question type, avg seconds, likely guesses (per area/type/chapter).
+
+## Dec 14, 2026
+- Reference sheets v1 (Surveying_Exam_Reference_Sheets_v1.docx, 22 pages, native Word equations): 19 one-page sheets by problem type (HC-1, HC-2, HC-4, HC-6, HC-10, HC-15, CS-1, CS-3, CS-5, PH-1, PH-4, PH-3, MS-1, MS-2, MS-3, EW-1, EW-2, EW-4, EW-5), index with page numbers, gap-log page. Not yet covered: vertical curves, leveling, traverse/area, PLSS, datums/GPS, stadia, concept questions.
+- Reference rating in review (every question, right or wrong): Didn't use / Found and helped / Found but unclear or slow / Looked, not there / No sheet for this type, plus a page-used box. Stored in QA store (ref, refpg, refver) and the log (rf).
+- Weekly report: REFERENCE SHEETS section (counts, gaps by problem class, EET chapter and PassPE chapter, gap question list, wrong-without-using count). JSON key: reference.

@@ -516,3 +516,11 @@ as the two deliverables at the end.
 - Miss reasons asked only at end of exam in review: radio buttons + free-text note. Weekly report (copy / download JSON) covers 14 days plus full history.
 - Hint ladder (3 levels) in Study mode. Exam A answer key fix: sentinel bug found and fixed; all 184 Q1-184 answers match the CPESR originals.
 - Known: Word colour coding lost (kept only inside images); Q185+ equations are images; Exam A page references not yet shown; area mapping of curves/earthwork (V in simulator vs III/IV in Crosswalk) pending decision. EXAM_DATE = 2027-02-25.
+
+## Dec 13, 2026 (evening)
+- Guessed/lucky mark on correct answers (results table + review panel); counted as not known in assessment, weekly report, plan chips. Plan file may carry optional `guessed_ids`.
+- Watermark (c CivilPESurveyingReview.com) whited out: 144 embedded figures + 17 examA PNGs. Re-scan clean.
+- Q6034/Q6039: compound-curve sketch added to question figure. Q6023 key verified (62.1 deg). Q6040 needs original Exam 6 PDF; Q6055 question figure unrecoverable.
+- Area remap (Crosswalk): hc, vc -> III; earthwork -> IV. Construction stays V. Plan rebuilt so weekdays are 8/4/8/2/6 under the new areas. Past history keeps working (areas are looked up from the question).
+- Q6039 removed (duplicate of 6034). Q6040: source question has no extra wording; worked note added to its solution (PT = 20+01.08, key C verified).
+- Weekly report: by question type, avg seconds, likely guesses (per area/type/chapter).

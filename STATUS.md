@@ -1,6 +1,36 @@
 # CA PE Civil Surveying CBT — Project Status
 
-Last updated: December 11, 2026 (Conceptual-B import, 381 questions)
+Last updated: December 31, 2026 (Conceptual-B addendum Q382-Q416)
+
+## Session: Dec 31, 2026 — Conceptual-B addendum (Q382-Q416)
+
+- **Added 35 questions to source `Conceptual-B`**, ids 90382-90416 (= 90000 +
+  the printed question number). Source: "Exam B Conceptual Addendum Q382-Q415"
+  (34 questions: measurements and errors, contours, earthwork, control and
+  traverse, construction staking definitions, spirals) plus **Q416**, a
+  one-line cubic feet to cubic yards conversion that the owner cut from the
+  printed addendum to save a page and asked to keep in the simulator only
+  (stem written fresh; `orig` says so). Printed numbering stays Q1-Q415.
+- Same record format as the Dec 11 import (`qtype` theory; Q416 quick),
+  Why text becomes the solution. Topic/cat/chP/chE assigned by hand, not by
+  keyword: theory 382,384-386; equip 383; topo 387-388; earth 389-392 and
+  416; trav 393-394; gis 395; intro 396-397; constr 398-413; spiral 414-415.
+- **Duplicate check against the whole bank (stem similarity >= .72 and choice
+  overlap >= .45): none found**, so no `duplicate_of` tags. Nearest misses
+  were 387 vs 90134 and 403 vs 90280 (different questions).
+- **15 of the 35 have five choices (A-E).** The code only knew A-D
+  (`CBT_LETTERS`), so a fifth choice showed as "undefined)" and its answer
+  could not be graded. `CBT_LETTERS` now includes 'E'. This also fixes the
+  existing five-choice question Chelapati-17 id 20055.
+- Landing subtitle: Conceptual Exam B (416); total 2,315 combined (was 2,281,
+  which was one more than the questions actually in the file: CPESR-Exam6
+  holds 54 of its 55 questions; not touched this session, logged here).
+- Validation: JSON parses, 2,315 unique ids, `node --check` passes on the main
+  script, headless-browser run: session starts with no page errors, Q384
+  (answer E) grades correctly with letters A-E, Q388 and Q416 render and grade.
+- Existing progress history is unaffected (no existing ids changed).
+- Not done on purpose: attempted/total display next to the progress percent
+  (planned for the combined update, see the project's findings log).
 
 ## Session: Dec 11, 2026 — Conceptual Exam B import
 
